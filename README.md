@@ -1,4 +1,4 @@
-# Going Deeper with Convolutional Neural Network for Stock Market Prediction
+# multiple
 Repository for Going Deeper with Convolutional Neural Network for Stock Market Prediction
 
 ## Introduction
