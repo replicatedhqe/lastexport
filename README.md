@@ -1,4 +1,4 @@
-# multiple
+# lastexport
 Repository for Going Deeper with Convolutional Neural Network for Stock Market Prediction
 
 ## Introduction
